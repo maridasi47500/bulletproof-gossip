@@ -1,0 +1,3 @@
+- sortie album pays, 
+- gossip album pays
+- artist gossip
