@@ -1,3 +1,14 @@
 - sortie album pays, 
 - gossip album pays
 - artist gossip
+- Par exemple voici de l'aide pour écrire un article à la façon du groupe de musique
+- Insérer une photo
+- Insérer phus d ephotos
+- le titre et content de l'article
+- Un membre du group a été reconnu sur la photo 1
+- Remplacer La photo 1 avec le membre no° [combien} du groupe de musique n°2 ?
+- Membre npm
+- Ajouter beaucoup de photos du membre pour faciliter la reconnaissance dans les photos
+- Un nom de membre a été trouvé dans le texte remplacer par quel nom de membre ?
+- Sauvergarder les reglages
+- (le script remplace dans le texte une div (span) autour du nom du musicien reconnu dans le texte et le javascript remplacera le nom par un autre
